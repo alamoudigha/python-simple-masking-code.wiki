@@ -46,7 +46,21 @@ cond       | to keep the while loop working until getting 0 input
 
 ### the code 
 
-1. #### masking method
+1. importing and checking the csv file
+```python
+try_again = 1
+while try_again == 1:
+    csv_file = input("what is the name of your file ? ")+".csv"
+    if os.path.exists(csv_file) == True:
+        with open(csv_file, mode ='r') as file_name:
+            csv_array = list(csv.reader(file_name))
+            break
+    else:
+        try_again = int(input("### FILE DOESNT EXIST ###\n\npress 1 to try again : "))
+
+``` 
+
+2. #### masking method
 ```python
 
 def masking(csv_array):
@@ -67,7 +81,7 @@ def masking(csv_array):
 
 
 ```
-2. #### unmasking method
+3. #### unmasking method
 ```python
 def un_masking(csv_array):
     a1 = []
