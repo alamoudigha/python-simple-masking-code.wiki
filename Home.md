@@ -11,6 +11,8 @@
 
 * [The code](#code)    
 
+* [References](#ref)  
+
 ***
 <a name="intro"/>
 
@@ -46,7 +48,7 @@ cond       | to keep the while loop working until getting 0 input
 
 ### the code 
 
-1. importing and checking the csv file
+1. #### importing and checking the csv file
 ```python
 try_again = 1
 while try_again == 1:
@@ -99,5 +101,8 @@ def un_masking(csv_array):
     dataframe = pd.DataFrame(a4) 
     return dataframe.to_csv(r"{}\{}.csv".format((input("What is the path of your new file? : ")),(input("what is the name of the file? : "))))
 ```
+***
+<a name="ref"/>
 
-
+### references 
+* Kaggle student data 
