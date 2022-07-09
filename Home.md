@@ -6,7 +6,6 @@
 [Introduction](#intro)  
 [Variables Description](#var)    
 [Packages](#pac)
-
 [The code](#code)    
 
 ***
