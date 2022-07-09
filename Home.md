@@ -45,6 +45,7 @@ cond       | to keep the while loop working until getting 0 input
 <a name="code"/>
 
 ### the code 
+#### masking method
 ```python
 
 def masking(csv_array):
