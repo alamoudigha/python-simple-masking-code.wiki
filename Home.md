@@ -5,7 +5,8 @@
 ### Table of Contents  
 [Introduction](#intro)  
 [Variables Description](#var)    
-[Packages](#pac)   
+[Packages](#pac)
+[The code](#code)    
 
 ***
 <a name="intro"/>
@@ -37,4 +38,27 @@ cond       | to keep the while loop working until getting 0 input
 * csv
 * pandas
 * os.path
+***
+<a name="code"/>
+
+### the code 
+'''python
+def masking(csv_array):
+    a1 = []
+    a2 = []
+    a3 = []
+    for i in csv_array:
+        for j in i:
+            for char in j:
+                masked = chr(ord(char)+1)
+                a1.extend(masked)
+            a2.extend([''.join(a1)])
+            a1 =[]
+        a3.append(a2)
+        a2 = []
+    dataframe = pd.DataFrame(a3) 
+    return dataframe.to_csv(r"{}\{}.csv".format((input("What is the path of your new file? : ")),(input("what is the name of the file? : "))))
+
+'''
+
 
