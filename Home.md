@@ -45,7 +45,8 @@ cond       | to keep the while loop working until getting 0 input
 <a name="code"/>
 
 ### the code 
-#### masking method
+
+1. #### masking method
 ```python
 
 def masking(csv_array):
@@ -65,6 +66,24 @@ def masking(csv_array):
     return dataframe.to_csv(r"{}\{}.csv".format((input("What is the path of your new file? : ")),(input("what is the name of the file? : "))))
 
 
+```
+2. #### unmasking method
+```python
+def un_masking(csv_array):
+    a1 = []
+    a2 = []
+    a4 = []
+    for i in csv_array:
+        for j in i:
+            for char in j:
+                un_masked = chr(ord(char)-1)
+                a1.extend(un_masked)
+            a2.extend([''.join(a1)])
+            a1 =[]
+        a4.append(a2)
+        a2 = []
+    dataframe = pd.DataFrame(a4) 
+    return dataframe.to_csv(r"{}\{}.csv".format((input("What is the path of your new file? : ")),(input("what is the name of the file? : "))))
 ```
 
 
