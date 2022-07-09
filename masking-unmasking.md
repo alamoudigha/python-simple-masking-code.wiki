@@ -5,7 +5,7 @@
 ### Table of Contents  
 [Introduction](#intro)  
 [Variables Description](#var)    
-
+[Packages](#pac)   
 
 ***
 <a name="intro"/>
@@ -30,4 +30,11 @@ a3         | third array to save objects
 dataframe  | to save the array as data frame
 cond       | to keep the while loop working until getting 0 input 
 ***
+<a name="pac"/>
+
+### packages 
+* numpy
+* csv
+* pandas
+* os.path
 
